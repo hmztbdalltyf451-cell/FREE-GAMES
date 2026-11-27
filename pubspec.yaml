@@ -1,0 +1,22 @@
+name: free_games
+description: Free Games - تطبيق جمع نقاط واستبدالها
+publish_to: "none"
+version: 1.0.0+1
+
+environment:
+  sdk: ">=3.3.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  firebase_core: any
+  firebase_auth: any
+  cloud_firestore: any
+  cloud_functions: any
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+flutter:
+  uses-material-design: true
